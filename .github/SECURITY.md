@@ -2,8 +2,7 @@
 
 WarRoom Desktop is an independent, unofficial open-source project maintained at
 [nikolailiev22-bot/warroom-desktop](https://github.com/nikolailiev22-bot/warroom-desktop).
-**Do not** send WarRoom Desktop security reports to T3 Tools, Inc. — they are not affiliated with
-or responsible for WarRoom Desktop.
+
 
 ## Reporting a Vulnerability
 
