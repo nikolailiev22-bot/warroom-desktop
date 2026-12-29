@@ -3,7 +3,6 @@
 WarRoom Desktop is an independent, unofficial open-source project maintained at
 [nikolailiev22-bot/warroom-desktop](https://github.com/nikolailiev22-bot/warroom-desktop).
 
-
 ## Reporting a Vulnerability
 
 Please report security vulnerabilities privately through GitHub Security Advisories:
