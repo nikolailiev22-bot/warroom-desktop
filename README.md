@@ -117,4 +117,4 @@ WarRoom is **100% local-first**:
 
 ## License
 
-Source code is licensed under the [MIT License](./LICENSE). See [WARROOM_FORK.md](./WARROOM_FORK.md) for fork architecture details.
+Licensed under the [MIT License](./LICENSE) — Copyright (c) 2026 Nikola Iliev (WarRoom Desktop) and Copyright (c) 2026 T3 Tools Inc. (original MIT-licensed T3 Code base). See [NOTICE.md](./NOTICE.md) and [WARROOM_FORK.md](./WARROOM_FORK.md) for attribution and architecture details.
